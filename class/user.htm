@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout Page</title>
+  <link rel="stylesheet" href="userstyle.css">
+</head>
+<body>
+  <div class="checkout-container">
+    <div class="login-section">
+      <h2>LOGIN</h2>
+      <p>Chandan Sahu <span class="phone">+917205107541</span></p>
+      <button class="change-btn">CHANGE</button>
+    </div>
+
+    <div class="delivery-section">
+      <h2>DELIVERY ADDRESS</h2>
+      <div class="address">
+        <input type="radio" id="address1" name="address" checked>
+        <label for="address1">
+          <strong>Chandan Sahu</strong> <span class="phone">8926171010</span>
+          <p>N5/503, IRC Village, Jayadev Vihar, Bhubaneswar, Odisha - 751015</p>
+        </label>
+        <button class="edit-btn">EDIT</button>
+      </div>
+      <div class="address">
+        <input type="radio" id="address2" name="address">
+        <label for="address2">
+          <strong>Subham Jena</strong> <span class="phone">9178553809</span>
+          <p>ITER, Bhubaneswar, Odisha - 751030</p>
+        </label>
+      </div>
+      <button class="add-address-btn">+ Add a new address</button>
+    </div>
+    
+    <div class="price-summary">
+      <h2>PRICE DETAILS</h2>
+      <ul>
+        <li>Price (1 item): <span>₹12,999</span></li>
+        <li>Delivery Charges: <span>FREE</span></li>
+        <li>Packaging Charge: <span>₹59</span></li>
+        <li><strong>Total Payable:</strong> <span>₹13,058</span></li>
+        <li class="savings">Your Total Savings on this order: <span>₹4,941</span></li>
+      </ul>
+    </div>
+    
+    <div class="order-summary">
+      <h2>ORDER SUMMARY</h2>
+    </div>
+    
+    <div class="payment-options">
+      <h2>PAYMENT OPTIONS</h2>
+    </div>
+  </div>
+</body>
+</html>

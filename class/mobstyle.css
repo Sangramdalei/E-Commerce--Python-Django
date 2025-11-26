@@ -1,0 +1,96 @@
+*{
+    margin: 0%;
+    padding: 0%;
+   
+}
+body{
+    background-color: rgba(127, 255, 212, 0.024);
+}
+.mobcontainer{
+    width: 100%;
+    height: 4850px;
+    display: flex;
+    justify-content: space-between;
+}
+.let{
+    height: 100%;
+    width: 20%;
+
+    box-shadow: 0px 0px 10px gray;
+}
+.mobcon{
+    height: 100%;
+    width: 80%;
+
+}
+.mobcon1{
+    height: 500px;
+    width: 100%;
+    margin: 0px 10px 0px 10px;
+    display: flex;
+ 
+}
+.con1img{
+    height: 100%;
+    width: 30%;
+  
+}
+.con1img img{
+    height: 85%;
+
+}
+.con1des{
+    height: 100%;
+    width:50%;
+     margin-top: 30px;
+}
+.con1des  a{
+    text-decoration: none;
+    color: black;
+  
+}
+.con1des  a:hover{
+    color: rgb(38, 132, 204);
+}
+.con1pri{
+    height: 100%;
+    width:30%;
+    margin-top: 30px;
+
+}
+.con1des ul li{
+    font-size: 30px;
+    margin-left: 30px;
+    margin-top: 30px;
+}
+.con1des  h2{
+    font-size: 40px;
+  
+}
+.con1pri ul li{
+    font-size: 30px;
+    margin-left: 50px;
+    margin-top: 30px;
+}
+.con1pri h1{
+    margin-left: 28px; 
+    font-size: 50px;  
+}
+.con1pri ul li a{
+    text-decoration: none;
+    color: black;
+    
+}
+.sup img{
+    margin-left: 40px;
+    margin-top: 10px;
+}
+.btn-1{
+    height: 50px;
+    width: 150px;
+    margin-left: 0px;
+    margin-top: 50px;
+    background-color:rgb(11, 192, 23);
+    font-size: 20px;
+}
+

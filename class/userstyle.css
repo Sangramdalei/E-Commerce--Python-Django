@@ -1,0 +1,95 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    
+    font-size: 20px;
+  }
+  
+  .checkout-container {
+    max-width: 100%;
+    max-height: 900px;
+    margin: 20px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  h2 {
+    color: #333;
+    font-size: 1.2em;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+  }
+  
+  p {
+    margin: 5px 0;
+  }
+  
+  .phone {
+    font-weight: bold;
+  }
+  
+  button {
+    padding: 8px 12px;
+    background: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background: #0056b3;
+  }
+  
+  .login-section,
+  .delivery-section,
+  .price-summary {
+    margin-bottom: 20px;
+  }
+  
+  .delivery-section .address {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .delivery-section input[type="radio"] {
+    margin-top: 8px;
+  }
+  
+  .delivery-section label {
+    flex: 1;
+  }
+  
+  .delivery-section .edit-btn {
+    background: #ffc107;
+  }
+  
+  .delivery-section .add-address-btn {
+    display: block;
+    margin-top: 10px;
+    background: #28a745;
+  }
+  
+  .price-summary ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .price-summary li {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }
+  
+  .price-summary .savings {
+    color: green;
+    font-weight: bold;
+  }

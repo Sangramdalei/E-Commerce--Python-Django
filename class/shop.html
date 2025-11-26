@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Navbar</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar {
+            background-color: #fff;
+            color: #333;
+            padding: 10px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            width: 100%;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .navbar-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: auto;
+            padding: 0 20px;
+        }
+
+        .menu {
+            display: flex;
+            gap: 20px;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropdown button {
+            background-color: transparent;
+            border: none;
+            font-size: 1em;
+            font-weight: bold;
+            color: #333;
+            cursor: pointer;
+            padding: 10px 15px;
+            outline: none;
+        }
+
+        .dropdown button:hover {
+            background-color: #f0f0f0;
+            border-radius: 5px;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #fff;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            min-width: 200px;
+            border-radius: 5px;
+            overflow: hidden;
+            border: 1px solid #ddd;
+            z-index: 1;
+        }
+
+        .dropdown-content a {
+            display: block;
+            padding: 10px;
+            text-decoration: none;
+            color: #333;
+            font-size: 0.9em;
+            border-bottom: 1px solid #eee;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #f9f9f9;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        .container {
+    display: flex;
+    max-width: 1200px;
+    margin: 20px auto;
+    gap: 20px;
+}
+
+.sidebar {
+    width: 25%;
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.sidebar h3 {
+    margin: 10px 0;
+}
+
+.filter-section {
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.filter-section input[type="checkbox"] {
+    margin-right: 10px;
+}
+
+.filter-section label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.price-range {
+    margin: 10px 0;
+}
+
+.main-content {
+    width: 75%;
+}
+
+.product-listing {
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+    margin: 10px 0;
+    padding: 15px;
+    display: flex;
+    gap: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.7);
+    height:250px;
+}
+
+.product-image {
+    flex: 0 0 150px;
+}
+
+.product-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.product-info {
+    flex: 1;
+    height:100px;
+}
+
+.product-info h3 {
+    font-size: 1.5em;
+    margin: 0 0 10px;
+}
+
+.product-details {
+    font-size: 0.9em;
+    color: #555;
+    margin: 10px 0;
+}
+
+.product-price {
+    font-size: 1.5em;
+    color: #333;
+    margin: 10px 0;
+}
+
+.product-offer {
+    color: #ff5722;
+    font-size: 1em;
+    margin-top: 5px;
+}
+.butt a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+   
+}
+.butt{
+    height: 40px;
+    width: 100px;
+    background-color:rgb(35, 171, 35);
+    border: 1px solid black;
+    text-align: center;
+    padding-top: 5px;
+    box-shadow: 0px 0px 5px gray;
+    border-radius: 10px;
+
+}
+    </style>
+
+   <!-- Navigation Bar -->
+   <nav class="navbar">
+    <div class="navbar-container">
+        <div class="menu">
+            <!-- Dropdown for Electronics -->
+            <div class="dropdown">
+                <button>Electronics</button>
+                <div class="dropdown-content">
+                    <a href="#">Mobiles</a>
+                    <a href="#">Laptops</a>
+                    <a href="#">Cameras</a>
+                    <a href="#">Headphones</a>
+                </div>
+            </div>
+
+            <!-- Dropdown for TVs & Appliances -->
+            <div class="dropdown">
+                <button>TVs & Appliances</button>
+                <div class="dropdown-content">
+                    <a href="#">Televisions</a>
+                    <a href="#">Washing Machines</a>
+                    <a href="#">Refrigerators</a>
+                    <a href="#">Microwave Ovens</a>
+                </div>
+            </div>
+
+            <!-- Dropdown for Women -->
+            <div class="dropdown">
+                <button>Women</button>
+                <div class="dropdown-content">
+                    <a href="#">Clothing</a>
+                    <a href="#">Footwear</a>
+                    <a href="#">Jewellery</a>
+                    <a href="#">Handbags</a>
+                </div>
+            </div>
+
+            <!-- Dropdown for Baby & Kids -->
+            <div class="dropdown">
+                <button>Baby & Kids</button>
+                <div class="dropdown-content">
+                    <a href="#">Toys</a>
+                    <a href="#">School Supplies</a>
+                    <a href="#">Diapers</a>
+                    <a href="#">Baby Gear</a>
+                </div>
+            </div>
+
+            <!-- Dropdown for Home & Furniture -->
+            <div class="dropdown">
+                <button>Home & Furniture</button>
+                <div class="dropdown-content">
+                    <a href="#">Furniture</a>
+                    <a href="#">Home Decor</a>
+                    <a href="#">Kitchenware</a>
+                    <a href="#">Bedding</a>
+                </div>
+            </div>
+
+            <!-- Dropdown for Sports, Books & More -->
+            <div class="dropdown">
+                <button>Sports, Books & More</button>
+                <div class="dropdown-content">
+                    <a href="#">Fitness</a>
+                    <a href="#">Books</a>
+                    <a href="#">Music Instruments</a>
+                    <a href="#">Outdoor Gear</a>
+                </div>
+            </div>
+
+            <!-- Dropdown for Flights -->
+            <div class="dropdown">
+                <button>Flights</button>
+                <div class="dropdown-content">
+                    <a href="#">Domestic Flights</a>
+                    <a href="#">International Flights</a>
+                </div>
+            </div>
+
+            <!-- Dropdown for Offer Zone -->
+            <div class="dropdown">
+                <button>Offer Zone</button>
+                <div class="dropdown-content">
+                    <a href="#">Deals of the Day</a>
+                    <a href="#">Clearance Sale</a>
+                </div>
+            </div>
+
+            <!-- Dropdown for Grocery -->
+            <div class="dropdown">
+                <button>Grocery</button>
+                <div class="dropdown-content">
+                    <a href="#">Fruits & Vegetables</a>
+                    <a href="#">Staples</a>
+                    <a href="#">Snacks</a>
+                    <a href="#">Beverages</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h3>Filters</h3>
+            <div class="filter-section">
+                <h4>Categories</h4>
+                <label><input type="checkbox"> Smartphones</label>
+                <label><input type="checkbox"> Tablets</label>
+                <label><input type="checkbox"> Accessories</label>
+            </div>
+            <div>
+             <h4>Price Range</h4>
+                <input type="range" min="0" max="50000" step="1000" class="price-range" value="25000">
+            </div>
+            <div class="filter-section">
+                <h4>Brand</h4>
+                <label><input type="checkbox"> Xiaomi</label>
+                <label><input type="checkbox"> Samsung</label>
+                <label><input type="checkbox"> Apple</label>
+            </div>
+            <div class="filter-section">
+                <h4>Customer Rating</h4>
+                <label><input type="checkbox"> 4★ & above</label>
+                <label><input type="checkbox"> 3★ & above</label>
+                <label><input type="checkbox"> 2★ & above</label>
+            </div>
+        </div>
+
+        <!-- Product Listings -->
+        <div class="main-content">
+            <div class="product-listing">
+                <div class="product-image">
+                    <img src="shopping.webp" alt="Redmi 13">
+                    
+                    
+                </div>
+                
+                <div class="product-info">
+                    <a href="MCR-2 ECOMMERCE/page 2" ></a>
+                    <h3>Redmi 13 5G (Black Diamond, 128 GB)</h3>
+                    <p class="product-details">
+                        9,163 Ratings & 352 Reviews<br>
+                        6GB RAM, 128GB ROM, Expandable Up to 1TB<br>
+                        17.25 cm (6.79 inch) Full HD Display<br>
+                        108MP + 2MP | 13MP Front Camera<br>
+                        5030 mAh Lithium Polymer Battery<br>
+                        4th Gen 2 AI Processor<br>
+                        1 Year Manufacturer Warranty for Phone and 6 Months for Accessories
+                    </p>
+                    <p class="product-price">₹13,999 <span class="product-offer">22% off</span></p>
+                    <div class="butt">
+                        <a href="cartindex.html">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+            
+            
+
+            <div class="product-listing">
+                <div class="product-image">
+                    <img src="shopping (1).webp" alt="Redmi Note 13 Pro+">
+                </div>
+                <div class="product-info">
+                    <h3>Redmi Note 13 Pro+ 5G (Fusion Purple, 256 GB)</h3>
+                    <p class="product-details">
+                        10,112 Ratings & 804 Reviews<br>
+                        12GB RAM, 256GB ROM<br>
+                        16.84 cm (6.07 inch) Display<br>
+                        200MP + 8MP + 2MP | 16MP Front Camera<br>
+                        5000 mAh Battery<br>
+                        Dimensity 7200 Ultra 5G Processor<br>
+                        1 Year Manufacturer Warranty for Phone and 6 Months for Accessories
+                    </p>
+                    <p class="product-price">₹27,999 <span class="product-offer">17% off</span></p>
+                    <div class="butt">
+                        <a href="cartindex.html">Add to cart</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!---->
+    
+
+</body>
+</html>
